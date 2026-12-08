@@ -1,0 +1,100 @@
+{
+  "params": 900100,
+  "move_accuracy": {
+    "all": {
+      "positions": 110307,
+      "optimal": 0.9761
+    },
+    "opening (ply 7-12)": {
+      "positions": 27473,
+      "optimal": 0.9799
+    },
+    "early middle (13-20)": {
+      "positions": 52100,
+      "optimal": 0.9784
+    },
+    "late middle (21-30)": {
+      "positions": 24749,
+      "optimal": 0.97
+    },
+    "endgame (31-41)": {
+      "positions": 5985,
+      "optimal": 0.9626
+    }
+  },
+  "matches": {
+    "vs random, model moves first": {
+      "win": 200,
+      "draw": 0,
+      "loss": 0
+    },
+    "vs random, model moves second": {
+      "win": 200,
+      "draw": 0,
+      "loss": 0
+    },
+    "vs search engine, depth 2, model moves first": {
+      "win": 162,
+      "draw": 5,
+      "loss": 33
+    },
+    "vs search engine, depth 2, model moves second": {
+      "win": 163,
+      "draw": 15,
+      "loss": 22
+    },
+    "vs search engine, depth 4, model moves first": {
+      "win": 160,
+      "draw": 7,
+      "loss": 33
+    },
+    "vs search engine, depth 4, model moves second": {
+      "win": 166,
+      "draw": 17,
+      "loss": 17
+    },
+    "vs search engine, depth 6, model moves first": {
+      "win": 158,
+      "draw": 5,
+      "loss": 37
+    },
+    "vs search engine, depth 6, model moves second": {
+      "win": 154,
+      "draw": 16,
+      "loss": 30
+    },
+    "vs search engine, depth 8, model moves first": {
+      "win": 111,
+      "draw": 12,
+      "loss": 77
+    },
+    "vs search engine, depth 8, model moves second": {
+      "win": 153,
+      "draw": 24,
+      "loss": 23
+    },
+    "vs perfect solver, model moves first": {
+      "win": 51,
+      "draw": 39,
+      "loss": 110
+    },
+    "vs perfect solver, model moves second": {
+      "win": 0,
+      "draw": 0,
+      "loss": 200
+    }
+  },
+  "longest_wins": {
+    "vs random, model moves first": "4662216466444341122117212335333777655",
+    "vs random, model moves second": "653315655232236661675777372272351144",
+    "vs search engine, depth 2, model moves first": "42232122414411454551565566667677777133233",
+    "vs search engine, depth 2, model moves second": "234434435367633414755266261557111152226777",
+    "vs search engine, depth 4, model moves first": "46622444224664661111521277137777333335555",
+    "vs search engine, depth 4, model moves second": "452424131442112232141555665666533367773777",
+    "vs search engine, depth 6, model moves first": "46644146446617161135373373377217552222255",
+    "vs search engine, depth 6, model moves second": "146444665664335411655515711777773333222222",
+    "vs search engine, depth 8, model moves first": "444445515224225553777111727712166666633",
+    "vs search engine, depth 8, model moves second": "232272522635771355357735731161114444664664",
+    "vs perfect solver, model moves first": "44444222266662642373367775771335511111355"
+  }
+}

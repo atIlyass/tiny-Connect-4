@@ -1,0 +1,20 @@
+# generated data, caches and builds (prep.py and the zig command recreate them)
+data/
+__pycache__/
+.venv/
+.zig-cache/
+solver/*.exe
+solver/*.pdb
+.claude/
+
+# early experiments
+weights/pilot.pt
+results/train_pilot.jsonl
+
+# browser demo: not part of the model
+demo/
+export.py
+
+# only the headline GIF is published; gif.py --vs renders others locally
+assets/*.gif
+!assets/model_vs_perfect_solver.gif
